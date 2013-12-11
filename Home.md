@@ -4,3 +4,5 @@
 
 이 위키를 방문해 주셔서 감사합니다. 이 위키는 앱의 변경사항 등의 내용들이 기록될 예정입니다.  
 현재 앱은 개발 중에 있습니다.
+
+* [Changelogs](https://github.com/sukso96100/zionhs/wiki/Changelogs)
