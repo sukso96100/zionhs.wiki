@@ -10,16 +10,16 @@ v0.1-experimental-3
 
 2013.12.13
 
-[--en--]
-(done)schoolintro activity
-(added)Notify when ShakeDetectService is running
-(added)AutoStarter - Make ShakeDetectService Start on boot
-(added)Fancy Transition Animations
-[--ko--]
-(완성)학교소개 화면
-(추가됨)ShakeDetectService<흔들기서비스> 가 실행중일떄 상태바를 통해 알림
-(추가됨)디바이스 부팅시 흔들기 서비스 자동시작
-(추가됨)화면사이 전환 효과들
+* [--en--]
+* (done)schoolintro activity
+* (added)Notify when ShakeDetectService is running
+* (added)AutoStarter - Make ShakeDetectService Start on boot
+* (added)Fancy Transition Animations
+* [--ko--]
+* (완성)학교소개 화면
+* (추가됨)ShakeDetectService<흔들기서비스> 가 실행중일떄 상태바를 통해 알림
+* (추가됨)디바이스 부팅시 흔들기 서비스 자동시작
+* (추가됨)화면사이 전환 효과들
 
 ### 0.1-experimental-2
 
