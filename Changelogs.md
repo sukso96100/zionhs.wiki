@@ -10,14 +10,14 @@ v0.1-experimental-4
 
 2013.12.14
 
-[--en--]
-(done)Notices Activity
-(done)Schedule Activity
-(added, not done yet)Tutorial Activity
-[--ko--]
-(완성)공지사항 화면 - 학교홈페이지에 올라온 최근 15개의 공지사항을 보여줌
-(완성)학사일정 화면 - 이번달 학사일정을 보여줌
-(미완성)튜토리얼 화면 - 앱을 처음 사용하는 경우 나타남
+* [--en--]
+* (done)Notices Activity
+* (done)Schedule Activity
+* (added, not done yet)Tutorial Activity
+* [--ko--]
+* (완성)공지사항 화면 - 학교홈페이지에 올라온 최근 15개의 공지사항을 보여줌
+* (완성)학사일정 화면 - 이번달 학사일정을 보여줌
+* (미완성)튜토리얼 화면 - 앱을 처음 사용하는 경우 나타남
 
 ### 0.1-experimental-3
 
