@@ -10,16 +10,16 @@ v0.1-beta1
 
 2013.12.15
 
-[--en--]
-(Added)Notices for Parents
-(Added)Activities related to Legal Notices Documents
-(Added)GNU GPL v3
-(done)Tutorial Activity
-[--ko--]
-(추가됨)가정통신문 화면
-(추가됨)법적 고지사항 문서 화면들 - README, COPYING, NOTICES, CONTRIBUTORS
-(추가됨)GNU 일반 공중 사용 허가서 V3
-(완료됨)튜토리얼 화면
+* [--en--]
+* (Added)Notices for Parents
+* (Added)Activities related to Legal Notices Documents
+* (Added)GNU GPL v3
+* (done)Tutorial Activity
+* [--ko--]
+* (추가됨)가정통신문 화면
+* (추가됨)법적 고지사항 문서 화면들 - README, COPYING, NOTICES, CONTRIBUTORS
+* (추가됨)GNU 일반 공중 사용 허가서 V3
+* (완료됨)튜토리얼 화면
 
 ### 0.1-experimental-4
 
