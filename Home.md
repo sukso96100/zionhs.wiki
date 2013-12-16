@@ -6,3 +6,4 @@
 현재 앱은 개발 중에 있습니다.
 
 * [릴리즈 노트(Release Note)](https://github.com/sukso96100/zionhs/wiki/Release-Note)
+* [프로젝트에 기여하기](https://github.com/sukso96100/zionhs/wiki/Contribute-to-This-Project)
