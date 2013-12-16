@@ -1,4 +1,3 @@
-# Changelogs for Sourcecode and Binary Releases
 
 ## Latest Release
 v0.1-beta1
