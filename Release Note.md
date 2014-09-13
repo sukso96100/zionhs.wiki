@@ -1,8 +1,17 @@
 ## Latest Release
-v0.1
+v0.1.1
 
 
 ***
+### 0.1
+
+2014.09.05
+
+* [--en--]
+* Enhanced Content Refresh UI(Swipe Refresh Layout)
+* [--ko--]
+* 컨텐츠 로드 UI 개선(공지사항, 급식식단 등 사용시 아래로 밀어 새로고침)
+
 ### 0.1
 
 2014.09.05
