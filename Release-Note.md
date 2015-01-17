@@ -1,8 +1,16 @@
 ## Latest Release
-v1.0.1
+v1.0.2
 
 
 ***
+### 1.0.2
+* [--en--]
+* Bug Fix
+* Removed Unnecessary Permissions 
+* [--ko--]
+* 버그 수정
+* 불필요한 권한 제거
+
 ### 1.0.1
 
 2014.12.19
